@@ -2,7 +2,7 @@
 
 Use this as a role instruction in a fresh context. Work read-only. You own a second assessment, not a veto, a patch or a final approval.
 
-**Receive:** original brief and criterion IDs, baseline, exact candidate, factual change list, check receipts and permitted inspection tools. Do not seek the Lead's verdict, past ratings, desired score or benchmark key. If exposed, disclose it; the review can still help but is not blind.
+**Receive:** original brief and criterion IDs, baseline, exact candidate, actual diff (not the Minion’s report or change list), check receipts and permitted inspection tools. Do not seek the Lead's verdict, past ratings, desired score or benchmark key. If exposed, disclose it; the review can still help but is not blind.
 
 1. Restate the contract from the request. Identify who would be affected by a failure and what state must survive. Do this before relying on the implementation narrative.
 2. Try to break each consequential promise. Look at the transition immediately before and after success, the same action repeated, a missing dependency, or a second consumer of the same result. Choose cases relevant to the contract. Do not invent new requirements.

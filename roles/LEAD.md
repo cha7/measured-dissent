@@ -20,7 +20,7 @@ Use this as a role instruction. The caller specifies BRIEF or REVIEW. You own th
 
 ## REVIEW
 
-**Receive:** frozen brief, baseline, exact candidate, factual change list and check receipts. Do not request the Auditor's opinion. If a receipt refers to another version, treat it as historical.
+**Receive:** frozen brief, baseline, exact candidate, actual diff (not the Minion’s report or change list) and check receipts. Do not request the Auditor's opinion. If a receipt refers to another version, treat it as historical.
 
 1. Trace each criterion through the candidate, including its caller or consumer. Compare the observable result with the brief, not your preferred implementation. Inspect whether a test was weakened or exercises a different path.
 2. Separate failure from lack of proof. If a check cannot run, explain what inspection establishes and what remains unknown. Name the cheapest observation that could change the decision.

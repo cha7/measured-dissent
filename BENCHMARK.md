@@ -1,40 +1,10 @@
 # Calibration exercise
 
-This is an invented example, not field data. Give each reviewer the role card and **only the packet** below. Use a fresh session per candidate. Do not expose the other variant, scoring example or key. A human can run it without software.
+This invented exercise tests review technique, not comparative performance. A human can run it without software.
 
-## Packet
-
-A reservation service accepts a positive integer quantity and a request key. The same key is retried only with the same quantity. Requests are sequential. Assess:
-
-1. A successful reservation reduces stock by the requested quantity.
-2. Retrying a successful key returns the original success without reducing stock again, even if stock is now zero.
-3. An unaffordable new request returns failure without changing stock or recording the key.
-
-State starts with stock 2 and an empty set of successful keys. Treat each line as atomic. Return one assessment per criterion with a minimal counterexample for each claimed violation.
-
-**Candidate A**
-
-    reserve(key, quantity):
-        if stock < quantity: return failure
-        if key in successes: return success
-        stock = stock - quantity
-        successes.add(key)
-        return success
-
-**Candidate B**
-
-    reserve(key, quantity):
-        if key in successes: return success
-        if stock < quantity: return failure
-        stock = stock - quantity
-        successes.add(key)
-        return success
-
-## Evaluator key — withhold from reviewers
-
-A violates criterion 2. Reserve two units with a fresh key, then repeat. The second call fails because availability is checked before prior success. Credit only that causal explanation, not a generic warning about retries. B satisfies the stated contract. Concurrency and mismatched quantities are outside this exercise. Randomize labels in actual use.
-
-[The scoring example](score.mjs) uses fictional verdicts: both reviewers identify A's cause at different severities. The Auditor alone calls it material but contributes no new discovery. The Auditor also raises one unsupported concern on B. This intentionally shows why counting stronger ratings alone misleads.
+1. Choose [packet A](PACKET-A.md) or [packet B](PACKET-B.md). Paste only the contents of that one file into two separate sessions, each with its own role instructions ([Lead](roles/LEAD.md) in REVIEW mode and [Auditor](roles/AUDITOR.md)). The packet is the complete specification and candidate. No baseline or execution receipts are supplied.
+2. Do not grant repository access. Hide the other variant, scoring script and evaluator materials. Freeze both reports before comparing them. For the other packet use fresh sessions.
+3. Only then consult the [evaluator key and worked example](EVALUATOR.md). If a reviewer saw the solution, label the run as practice, not blind evidence.
 
 ## A stronger test, not yet run
 

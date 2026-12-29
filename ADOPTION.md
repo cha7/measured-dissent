@@ -10,30 +10,11 @@ Start with three conversations and a private decision log. One person can route 
 | 4. Audit | [Auditor](roles/AUDITOR.md) in a fresh session, identical frozen packet | Auditor report A |
 | 5. Decide | Owner compares both reports using the [decision record](PROTOCOL.md) | Cause, action, reason and recheck |
 
-For a first exercise, supply a candidate from the [benchmark](BENCHMARK.md) instead of asking the Minion to implement it. Keep the answer key and the example below away from both reviewers. In real work, provide the Minion's factual receipts, not an argument for acceptance.
+For a first exercise, skip planning and implementation: the [benchmark](BENCHMARK.md) supplies the criteria and candidates. Send each reviewer only its role instruction and the same single candidate packet. After both reports are frozen, open the [worked comparison](EVALUATOR.md).
 
-## Worked example: same cause, different severity
+For real work, forward observable check results and the actual diff, not the Minion’s report or change list. The Lead may remember planning; give the Auditor a fresh context. If a reviewer needs additional evidence, record the difference or give both reviewers a new matched packet.
 
-This fictional exchange explains Candidate A in the benchmark. It is not a measured agent run.
-
-**Owner:** “Retrying a successful reservation must return success without taking stock twice. Requests are sequential. Change only reservation handling. One correction round is available. No release.”
-
-**Lead brief, excerpt:** “C2: start with two units. Reserve two with key K, then repeat K. Expect success twice and zero units left. Preserve C1 (ordinary reservation) and C3 (insufficient stock with a new key).”
-
-**Minion handback:** “A checks available stock before looking up a prior success. I checked a retry with stock remaining by inspection. I did not run the zero-stock case.”
-
-**Frozen reports, excerpt:**
-
-| Role | C2 rating | Basis | Claim |
-|---|---|---|---|
-| Lead | Advisory | Inspected | The availability check runs before key lookup; retry at zero stock might be rejected. |
-| Auditor | Material | Inspected | First request reduces stock to zero. On retry, zero is less than two, so failure returns before key lookup. The caller sees a failed reservation despite a prior success. |
-
-**Owner reconciliation:** both describe the same condition. Record one cause, first identified by Review, with an Audit escalation. The stronger explanation changed the decision from proceed to correct. Count one rating mismatch, one newly serious rating and **zero new Audit discoveries**. Had the Lead only said “needs more testing” without naming the mechanism, the Auditor would instead get discovery credit.
-
-**Correction to Minion:** “Start from A. Preserve C1 and C3. Make C2 return the original success even after stock is exhausted. Recheck K and try a different key at zero stock. Return a new candidate and actual results.”
-
-**Recheck:** Candidate B checks prior success first. By inspection K succeeds twice; a new key fails at zero. That is inspection evidence, not a test run. Freeze B, review and audit B separately. Never pair Review A with Audit B. If the owner required execution, obtain a receipt before declaring that requirement satisfied.
+**Choose the purpose in advance.** For ordinary delivery, fix an obvious serious Review finding before paying for Audit if appropriate. Keep the Review-only record. For a paired comparison, obtain both verdicts on every selected candidate, even if the first report is negative. Do not pool those two designs.
 
 ## Decision rules for a human or a runner
 
