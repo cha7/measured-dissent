@@ -33,3 +33,7 @@ For an automated runner, use a task key, round, candidate identifier and criteri
 For each pair, count criteria flagged by either role, unequal ratings and Auditor-only serious ratings separately. Then compare causes manually. Same severity can conceal different causes; different severity can describe one cause. Only credit a new discovery after checking the claim.
 
 Record what changed (code, evidence, decision or nothing), useful confirmation versus repeat-only work, calls, owner minutes and available cost. A duplicate rating does not make an entire review redundant. Revisit accepted risks at next use or within 14 days. Keep unexercised risks separate. Ask whether a cheaper check could have delivered the same result. See [field notes](FIELD-NOTES.md) for denominators and limitations.
+
+## After the first correction
+
+Link each fix to the original failure and record what the recheck proved. For unchanged work, label new evidence separately; don't count it as another fix. After two corrections, use the [diminishing returns check](RETURNS.md) before authorizing more work. Keep the decision log separate from blind assessments. If only one reviewer sees new evidence, don't score that reassessment as a matched comparison.

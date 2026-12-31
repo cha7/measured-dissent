@@ -8,6 +8,8 @@
 
 ## Start here
 
+Use **measured dissent** to decide whether a concern matters. Use **[diminishing returns](RETURNS.md)** to decide whether to spend another round on it. A smaller objection count isn't proof of progress, and a repeated objection isn't proof of wasted work. The owner makes both decisions; the Lead, Minion and Auditor keep their existing roles.
+
 [Run a complete example](ADOPTION.md) with three conversations and a decision log. The procedure below is for measuring paired reviews. The [original workflow](FIELD-NOTES.md) often corrected work before Audit. For an uncontaminated exercise, give reviewers only their role and one candidate packet, not repository access.
 
 | Role | Owns | Contribution to measured dissent |

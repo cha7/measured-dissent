@@ -40,3 +40,7 @@ A discovery names a previously unidentified cause. Escalation raises its signifi
 A direction-only consultation can guide a correction but cannot replace the final independent assessment. Keep it out of paired measurements.
 
 For a non-code task, substitute a frozen draft and source packet for the code and checks. For example, challenge a report by tracing each quantitative claim back to its source table.
+
+## Across checkpoints
+
+Link each fix to the original failure and record what the recheck proved. For unchanged work, label new evidence separately; don't count it as another fix. After two corrections, use the [diminishing returns check](RETURNS.md) before authorizing more work. Keep the decision log separate from blind assessments. If only one reviewer sees new evidence, don't score that reassessment as a matched comparison.
