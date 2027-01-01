@@ -1,4 +1,38 @@
-# Field notes · snapshot 01
+# Field notes · cumulative observations
+
+## Snapshot 02 · what the larger sample changes
+
+This is a cumulative update, **not** an independent replication or a second group to add to snapshot 01. The workflow changed during collection. Same counting rule: latest complete Review and Audit on the same round and candidate, one rating per criterion per role. Exclude demos and direction-only advice.
+
+Of 68 tasks, 50 had qualifying activity. There were 71 complete pairs, 39 single-report groups and no incomplete pairs. Of the single-report groups, **36 already had serious concerns**. Correcting before the second assessment is useful but biases any comparison of who caught more.
+
+| Across 501 paired criteria | Count | Share |
+|---|---:|---:|
+| Either rating non-clear | 255 | 50.9% |
+| Different labels | 168 | 33.5% |
+| Either rated serious | 100 | 20.0% |
+| Both rated serious | 27 | 5.4% |
+| Audit alone rated serious | 64 | 12.8% |
+| Review alone rated serious | 9 | 1.8% |
+| Either unknown | 109 | 21.8% |
+
+Serious means material or blocking. Categories overlap. Of the 64 Audit-only serious ratings, Review had marked 31 clear, 25 advisory and 8 unknown. A severity change is not necessarily a new diagnosis. In 33 of 71 pairs the recorded model label was identical. Only two pairs were entirely clear; 26 had a later round recorded. None of these figures measures defect prevention, optimal model diversity or the value of an extra round.
+
+Every paired checklist still had at most 20 items. One non-clear item is at least 5%. **The proposed nonzero below-5% decision band is unusable for this sample**, not evidence against tolerating minor issues. Keep the risk decision explicit. Do not pad checklists or use pooled rates to release individual changes.
+
+### What to carry forward
+
+Ask two questions separately: what could go wrong if we stop, and what new evidence could another round produce? A repeated count can hide real progress, and fewer objections can hide more unknowns. Track a cause through confirmation, intervention, retest and later use. Distinguish a deliberate stop from acceptance. For recovery advice, record the intended next step, whether advice changed it and whether the resulting action worked. Without comparable tasks, owner time and adjudicated outcomes, net benefit remains unknown.
+
+### Lessons from later retrospectives · qualitative, not additional pairs
+
+A team can deliver a working change while its process fails. Record the product result and the intervention separately. Time spent deciding whether a risk is acceptable is different from time spent relaying an error that a worker could not see.
+
+For example, if a task begins halfway through an upgrade, the starting revision may already fail. Compare it with the last known working version as well as the candidate. A changed reference output warrants inspection, not automatic rejection or automatic replacement. Agree in advance whether completion means installed versions, verified behavior or deployment.
+
+When comparing workflows, separate clean starts from recoveries. Count repeated descriptions of one cause once, but retain the cost of every round. A later pass does not erase a rescue; a deliberate stop is not a pass. These observations inform the next comparison, not a claim that one workflow wins.
+
+## Snapshot 01 · original observations
 
 One personal workflow, mixed tasks, observational data. These are aggregate counts, not a representative sample, a comparison of products or a controlled benchmark.
 

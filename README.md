@@ -33,7 +33,7 @@ For example, a reviewer notices an ambiguous rounding rule. An auditor shows a r
 ## Contents
 
 - [Evidence protocol and decision record](PROTOCOL.md) — paste into separate conversations or adapt to an agent runner.
-- [Field notes](FIELD-NOTES.md) — what we counted, what we missed and why the proposed 5% tolerance remains untested.
+- [Field notes](FIELD-NOTES.md) — 71 paired assessments, the limits of the 5% hypothesis, and how to distinguish successful delivery from a workflow rescue.
 - [Benchmark](BENCHMARK.md) — a synthetic exercise and a design for a stronger comparison.
 - [Scoring example](score.mjs) — run `node score.mjs` with modern Node.js. No packages, credentials, network or private inputs.
 

@@ -28,4 +28,3 @@ This fictional exchange explains Candidate A in the benchmark. It is not a measu
 **Correction to Minion:** “Start from A. Preserve C1 and C3. Make C2 return the original success even after stock is exhausted. Recheck K and try a different key at zero stock. Return a new candidate and actual results.”
 
 **Recheck:** Candidate B checks prior success first. By inspection K succeeds twice; a new key fails at zero. That is inspection evidence, not a test run. Freeze B, review and audit B separately. Never pair Review A with Audit B. If the owner required execution, obtain a receipt before declaring that requirement satisfied.
-
