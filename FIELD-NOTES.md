@@ -1,5 +1,23 @@
 # Field notes · cumulative observations
 
+<!-- current-counts -->
+## Latest refresh · cumulative, not additive
+
+59 tasks with qualifying reports · 77 complete pairs · 44 single-report groups · 0 incomplete records or groups. Same counting rule as snapshot 02.
+
+| Across 539 paired criteria | Count | Share |
+|---|---:|---:|
+| Either rating non-clear | 273 | 50.6% |
+| Different labels | 177 | 32.8% |
+| Either rated serious | 105 | 19.5% |
+| Audit alone rated serious | 67 | 12.4% |
+| Either rated unknown | 122 | 22.6% |
+
+Rows overlap. Of 77 pairs, 2 were entirely clear and 27 were followed by a later round. 77 had 20 or fewer criteria, making a nonzero rate below 5% impossible for those pairs.
+<!-- /current-counts -->
+
+**How to read the update:** About half of paired criteria still draw a concern. Audit-only serious ratings are a reason to inspect the evidence, not a count of defects prevented. A correction before Audit can leave no pair. To judge the benefit, record what changed because of the finding and what the extra round cost.
+
 ## Snapshot 02 · what the larger sample changes
 
 This is a cumulative update, **not** an independent replication or a second group to add to snapshot 01. The workflow changed during collection. Same counting rule: latest complete Review and Audit on the same round and candidate, one rating per criterion per role. Exclude demos and direction-only advice.
